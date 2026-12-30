@@ -1,0 +1,1 @@
+window.STAFF_URL = ""; // Isi URL /exec web app internal, tanpa token atau kata sandi.
